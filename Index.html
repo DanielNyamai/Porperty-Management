@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StarProperties - Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">Star<span>Properties</span></div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <button class="btn-outline">Login</button>
+      <button class="btn-filled">Sign Up</button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Find Your Perfect Home in Kenya</h1>
+    <p>Browse thousands of properties for rent or sale across the country</p>
+
+    <!-- Search Form -->
+    <form id="searchForm" class="search-form">
+      <div class="form-group">
+        <label>Region</label>
+        <select id="city" name="city" required>
+            <option value="">Select City/Town First</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Neighbourhood</label>
+        <select id="area" name="area" required>
+          <option value="">Select Neighbourhood First</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Bedrooms</label>
+        <select name="size" required>
+          <option value="Any">Any</option>
+          <option value="Single">Single</option>
+          <option value="Double">Double</option>
+          <option value="Bedsitter">Bedsitter</option>
+          <option value="1 Bedroom">1 Bedroom</option>
+          <option value="2 Bedroom">2 Bedroom</option>
+          <option value="3 Bedroom">3 Bedroom</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Purpose</label>
+        <select name="type" required>
+          <option value="All">All</option>
+          <option value="Rent">Rent</option>
+          <option value="Buy">Buy</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-filled full-width">Search Properties</button>
+    </form>
+  </section>
+
+  <!-- Search Results -->
+  <section id="results" class="results-section"></section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <h3><span class="footer-highlight">Properties</span></h3>
+        <p>Finding your dream home made easy</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="#">Home</a></p>
+        <p><a href="#">Properties</a></p>
+        <p><a href="#">About Us</a></p>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <p>Email: danielnyama20@gmail.com</p>
+        <p>Phone: +254 769 688 717</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 StarProperties. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
